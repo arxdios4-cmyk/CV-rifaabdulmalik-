@@ -1,0 +1,2 @@
+# CV-rifaabdulmalik-
+tugas informatika 
